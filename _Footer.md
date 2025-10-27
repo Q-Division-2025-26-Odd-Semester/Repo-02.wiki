@@ -1,4 +1,4 @@
-# 🎭 Stage Experience: Client vs Designer Perspectives
+4.1 ESTABLISHING FUNCTIONS
 
 | Sl. No | Functions from Client Perspective             | Functions from Designer Perspective                          |
 |--------|-----------------------------------------------|--------------------------------------------------------------|
